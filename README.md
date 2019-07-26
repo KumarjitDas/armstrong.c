@@ -13,8 +13,10 @@ cd armstrong.c
 Then run the following command in the terminal...
 
 ```bash
-cc -std=c99 main.c
+cc -std=c99 main.c -lm
 ```
+
+> This program needs the _math_ library. That's why we add the `-lm` option.
 
 It should produce an output/executable file named `a.out`. Run it...
 
